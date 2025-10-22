@@ -1,4 +1,49 @@
-# RMV - CallCenter (Página "Em construção")
+# RMV CallCenter - Site Institucional
+
+Site institucional da RMV CallCenter, especialista em soluções de atendimento para provedores de internet.
+
+## 🚀 Tecnologias
+
+- HTML5
+- CSS3 (Custom Properties, Flexbox)
+- JavaScript (Vanilla)
+- Google Fonts (Inter)
+
+## 💡 Funcionalidades
+
+- Design responsivo
+- Animações suaves
+- Otimizado para SEO
+- Alta performance
+- Acessibilidade
+
+## 📦 Estrutura do Projeto
+
+```
+site/
+├── assets/
+│   ├── css/
+│   │   └── styles.css
+│   └── images/
+│       └── logo.svg
+├── index.html
+└── about.html
+```
+
+## 🔧 Desenvolvimento Local
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/etmaduckso/rmv-callcenter-site.git
+```
+
+2. Abra o projeto em seu editor favorito (recomendamos VS Code)
+
+3. Para visualizar, abra o arquivo `index.html` em seu navegador ou use um servidor local
+
+## 📝 Licença
+
+© 2025 RMV - CallCenter. Todos os direitos reservados.
 
 Pequeno site estático de manutenção para subir uma página "Em construção" enquanto o site completo é desenvolvido.
 
