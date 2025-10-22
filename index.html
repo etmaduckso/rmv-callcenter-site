@@ -49,14 +49,14 @@
         </div>
 
         <footer>
-            <p>© <span id="year"></span> RMV - CallCenter. Todos os direitos reservados.</p>
+            <p>© 2022 RMV - CallCenter. Todos os direitos reservados.</p>
         </footer>
     </main>
 
     <script>
-      // set current year
+      // set fixed year
       const yearEl = document.getElementById('year');
-      if(yearEl) yearEl.textContent = new Date().getFullYear();
+      if(yearEl) yearEl.textContent = "2022";
 
       // animate progress bar (reads width from CSS) on load
       document.addEventListener('DOMContentLoaded', function(){

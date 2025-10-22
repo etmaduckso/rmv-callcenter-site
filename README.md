@@ -43,7 +43,7 @@ git clone https://github.com/etmaduckso/rmv-callcenter-site.git
 
 ## 📝 Licença
 
-© 2025 RMV - CallCenter. Todos os direitos reservados.
+© 2022 RMV - CallCenter. Todos os direitos reservados.
 
 Pequeno site estático de manutenção para subir uma página "Em construção" enquanto o site completo é desenvolvido.
 
