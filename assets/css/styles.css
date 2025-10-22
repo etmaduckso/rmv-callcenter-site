@@ -1,0 +1,361 @@
+/* RMV - CallCenter - Em construção */
+:root {
+  /* Brand palette from attachments */
+  --rmv-green: #9FE62C; /* main bright green */
+  --rmv-green-dark: #0B3D12; /* deep green for gradient */
+  --rmv-dark: #000000;
+  --rmv-text: #FFFFFF;
+  --rmv-muted: rgba(255,255,255,0.75);
+
+  /* Buttons / accent */
+  --button-gradient-start: #0B3D91;
+  --button-gradient-end: #FF7A18;
+
+  /* UI tokens */
+  --card: rgba(255,255,255,0.03);
+  --radius: 12px;
+  --font-primary: 'Inter', system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+/* Navbar / Top banner tokens */
+:root {
+  --nav-bg: #0b0f12; /* near-black for header */
+  --nav-contrast: rgba(255,255,255,0.04);
+  --top-banner-bg: rgba(15,20,25,0.95);
+  --nav-height: 64px;
+  --search-bg: #0f1b22;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body {
+  margin: 0;
+  font-family: var(--font-primary);
+  background: linear-gradient(180deg, var(--rmv-dark) 0%, var(--rmv-green-dark) 100%);
+  color: var(--rmv-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Site top promotional banner */
+.site-top-banner{
+  /* center the promo banner to match content width */
+  width:100%;
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--top-banner-bg);
+  color: var(--rmv-green);
+  padding: 6px 0;
+  text-align:center;
+  font-size:0.95rem;
+  border-radius: 6px 6px 0 0;
+}
+
+/* Navbar */
+.site-navbar{
+  width:100%;
+  height:var(--nav-height);
+  /* make navbar container transparent so the inner panel aligns with content */
+  background: transparent;
+  display:block;
+  padding: 0;
+}
+/* ensure navbar sits above hero and other content */
+.site-navbar{position:relative;z-index:60}
+/* inner wrapper aligns navbar content to the same max-width as .content */
+.site-navbar .nav-inner{
+  width:100%;
+  max-width: 920px;
+  margin: 0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding: 0 20px; /* match content padding for alignment */
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--nav-contrast);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+.brand-logo{height:56px;display:block}
+
+.nav-banner{
+  color: var(--rmv-green);
+  font-weight:700;
+  text-align:center;
+  flex: 1 1 auto;
+  font-size:1.02rem;
+  line-height: var(--nav-height);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 12px;
+}
+.site-navbar .nav-left, .site-navbar .nav-right{display:flex;align-items:center;gap:1rem}
+.nav-search{
+  display:flex;align-items:center;gap:0.75rem;background:var(--search-bg);padding:0.6rem 0.75rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);
+  flex: 0 0 auto; /* keep search from expanding and pushing banner */
+}
+.nav-search input{background:transparent;border:none;color:var(--rmv-text);outline:none;font-size:1rem;width:420px}
+.nav-cta{display:flex;gap:0.75rem;align-items:center}
+.nav-cta .btn{padding:0.6rem 1rem;border-radius:8px}
+
+/* smaller screens */
+@media (max-width: 880px){
+  .nav-search input{width: 220px}
+  .site-navbar{padding:0 0.75rem}
+}
+
+/* Brand header */
+.brand{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:12px;
+  margin-bottom:32px;
+}
+.logo{
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--rmv-green);
+  letter-spacing: -1px;
+  text-transform: uppercase;
+}
+
+.company{
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--rmv-text);
+  opacity: 0.95;
+}
+
+.hero{
+  width: 100%;
+  max-width: 920px;
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 36px 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  text-align: center;
+  border: 1px solid rgba(159, 230, 44, 0.06);
+}
+
+/* .content is used on index.html - reuse hero visual style */
+.content{
+  width: 100%;
+  max-width: 920px;
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 36px 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  text-align: center;
+  border: 1px solid rgba(159, 230, 44, 0.06);
+  margin-top: 36px; /* ensure content sits below navbar */
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin: 0 0 1.25rem;
+  font-weight: 700;
+  color: var(--rmv-text);
+}
+
+.lead {
+  font-size: 1.125rem;
+  color: var(--rmv-muted);
+  margin: 0 0 1.5rem;
+  line-height: 1.5;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* about hero section: center within viewport */
+.about-hero {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.cta{display:flex;gap:12px;justify-content:center;margin-bottom:22px}
+.btn{
+  text-decoration:none;
+  padding:10px 18px;
+  border-radius:10px;
+  font-weight:600;
+  display:inline-block;
+}
+.cta {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, var(--button-gradient-start), var(--button-gradient-end));
+  color: var(--rmv-text);
+  box-shadow: 0 6px 18px rgba(11,61,145,0.12);
+}
+
+/* Green 3D button variants (brand) */
+.btn.green {
+  background: linear-gradient(180deg, #BFF67A, var(--rmv-green)); /* lighter top -> brand green */
+  color: var(--rmv-text); /* white text */
+  border: 1px solid rgba(0,0,0,0.28);
+  border-bottom-width: 3px;
+  border-bottom-color: rgba(0,0,0,0.32);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.45), inset 0 -6px 18px rgba(255,255,255,0.06);
+  transform: translateY(0);
+}
+.btn.green:active{transform: translateY(2px); box-shadow: 0 6px 12px rgba(0,0,0,0.38), inset 0 -3px 8px rgba(255,255,255,0.04)}
+.btn.green-outline{
+  background: #FFFFFF; /* white inside */
+  color: var(--rmv-green);
+  border: 1px solid rgba(159,230,44,0.9);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.6);
+}
+.btn.green-outline:hover{background: #FBFBFB}
+
+.btn.outline {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: transparent;
+  color: var(--rmv-text);
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.whatsapp-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.subtitle {
+  color: var(--rmv-green);
+  font-size: 1rem;
+  margin: 1rem 0 1.5rem;
+  font-weight: 600;
+}
+
+.progress{height:12px;background:rgba(255,255,255,0.06);border-radius:999px;overflow:hidden;margin:18px auto 8px;max-width:520px}
+.progress-bar{height:100%;width:65%;background:linear-gradient(90deg, #6CC44A, #9FE62C);transition:width 1.2s cubic-bezier(.2,.9,.3,1)}
+.small{color:var(--rmv-muted);font-size:13px}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--rmv-green);
+  margin: 0;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 1.75rem;
+  margin: 1rem 0 2rem;
+  font-weight: 500;
+}
+
+.launch-info {
+  color: var(--rmv-muted);
+  margin-top: 2rem;
+  font-size: 0.875rem;
+}
+
+footer {
+  margin-top: 4rem;
+  color: var(--rmv-muted);
+  font-size: 0.875rem;
+}
+
+.whatsapp-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+  
+  .container {
+    padding: 1.5rem;
+  }
+  
+  .cta {
+    flex-direction: column;
+  }
+  
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Accessibility Improvements */
+.btn:focus {
+  outline: 2px solid var(--rmv-green);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+}
+
+/* High contrast focus styles for accessibility */
+a:focus{outline:3px solid rgba(11,61,145,0.18);outline-offset:3px}
+
+/* Utilities */
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}

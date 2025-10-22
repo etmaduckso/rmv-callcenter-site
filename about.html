@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RMV - CallCenter | Especialistas em Atendimento</title>
+    <meta name="description" content="Somos especialistas em atendimento de provedores de internet. Soluções inovadoras a cada chamada.">
+    
+    <!-- Preconect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#000000">
+    
+    <!-- Security headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <main class="container">
+        <nav class="site-navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-inner">
+                <div class="nav-left">
+                    <a href="index.html" class="brand-link" aria-label="RMV home">
+                        <img src="assets/images/logo.svg" alt="RMV Call Center" class="brand-logo">
+                    </a>
+                </div>
+                <div class="nav-banner">Bem-vindo à RMV — Soluções inovadoras a cada chamada</div>
+                <!-- search removed to give prominence to the welcome banner -->
+            </div>
+        </nav>
+        <section class="about-hero">
+            <h2>SOMOS ESPECIALISTAS</h2>
+            <p class="lead">EM ATENDIMENTO DE<br>PROVEDORES DE INTERNET</p>
+            <p class="subtitle">Soluções inovadoras a cada chamada</p>
+            <p class="subtitle">Atendimento 360° para seus clientes</p>
+            <p class="subtitle">Relatórios detalhados de cada fase do ciclo de atendimento</p>
+        </section>
+
+        <section class="about-content">
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h3>Atendimento Especializado</h3>
+                    <p>Equipe treinada exclusivamente para atender as demandas específicas de provedores de internet.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Suporte 24/7</h3>
+                    <p>Disponibilidade total para garantir o melhor atendimento aos seus clientes a qualquer momento.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Soluções Personalizadas</h3>
+                    <p>Adaptamos nossos serviços às necessidades específicas da sua empresa.</p>
+                </div>
+            </div>
+
+            <div class="cta">
+                <a href="https://wa.me/5527998188120" class="btn green">
+                    <svg class="whatsapp-icon" viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="currentColor" d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                    </svg>
+                    Fale Conosco (27) 99818-8120
+                </a>
+                <a href="index.html" class="btn green-outline">Voltar</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>© <span id="year"></span> RMV - CallCenter. Todos os direitos reservados.</p>
+        </footer>
+        <script>
+            // Set dynamic year for footer
+            document.addEventListener('DOMContentLoaded', function(){
+                var y = new Date().getFullYear();
+                var el = document.getElementById('year');
+                if(el) el.textContent = y;
+            });
+        </script>
+    </main>
+</body>
+</html>

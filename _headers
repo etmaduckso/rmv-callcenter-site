@@ -1,0 +1,24 @@
+/* Netlify headers for basic security and caching
+   Note: Netlify _headers file uses the format:
+   <path>
+     Header-Name: value
+
+   Adjust CSP to your app needs. Server-level headers are preferred in production.
+*/
+
+/* Default security headers for all routes */
+/* Use careful CSP in production; the example below is permissive for a static page */
+/* / */
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'unsafe-inline';
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer-when-downgrade
+  Permissions-Policy: geolocation=(), camera=()
+
+/* Cache static assets long-term */
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=604800

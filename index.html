@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RMV - CallCenter | Em construção</title>
+    <meta name="description" content="RMV - CallCenter. Neste momento o site está em desenvolvimento. Em breve estaremos disponíveis para atender você.">
+    
+    <!-- Preconect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#000000">
+    
+    <!-- Security headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <main class="container">
+        <nav class="site-navbar" role="navigation" aria-label="Main navigation">
+            <div class="nav-inner">
+                <div class="nav-left">
+                    <a href="index.html" class="brand-link" aria-label="RMV home">
+                        <img src="assets/images/logo.svg" alt="RMV Call Center" class="brand-logo">
+                    </a>
+                </div>
+                <div class="nav-banner">Bem-vindo à RMV — Soluções inovadoras a cada chamada</div>
+                <!-- search removed to give prominence to the welcome banner -->
+            </div>
+        </nav>
+        <div class="content">
+            <h1>Estamos construindo algo incrível</h1>
+            <p class="lead">Nosso site está em desenvolvimento. Em breve estaremos disponíveis para atender você.</p>
+            
+            <div class="cta">
+                <a href="https://wa.me/5527998188120" class="btn green">Fale conosco</a>
+                <a href="about.html" class="btn green-outline">Saber mais</a>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            <p class="subtitle">Lançamento estimado: breve</p>
+        </div>
+
+        <footer>
+            <p>© <span id="year"></span> RMV - CallCenter. Todos os direitos reservados.</p>
+        </footer>
+    </main>
+
+    <script>
+      // set current year
+      const yearEl = document.getElementById('year');
+      if(yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // animate progress bar (reads width from CSS) on load
+      document.addEventListener('DOMContentLoaded', function(){
+        const bar = document.querySelector('.progress-bar');
+        if(bar){
+          // ensure starting from zero for animation
+          bar.style.width = '0%';
+          requestAnimationFrame(()=> setTimeout(()=> bar.style.width = bar.getAttribute('aria-valuenow') + '%', 50));
+        }
+      });
+    </script>
+</body>
+</html>
