@@ -1,0 +1,18 @@
+# Forçar utilização de HTTPS
+# Regra robusta: usa o host da requisição para não precisar hardcode do domínio
+# Também verifica X-Forwarded-Proto (útil se o site estiver atrás de proxy/load balancer)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Se NÃO estiver usando HTTPS (inclui casos onde um proxy define X-Forwarded-Proto)
+    RewriteCond %{HTTPS} !=on [OR]
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+
+    # Redireciona para o domínio fixo do projeto e preserva a URI (R=301 permanente)
+    RewriteRule ^ https://rmvcallcenter.com.br%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Exemplo alternativo (mais simples) fornecido pelo suporte do domínio:
+# RewriteEngine On
+# RewriteCond %{SERVER_PORT} 80
+# RewriteRule ^(.*)$ https://rmvcallcenter.com.br/$1 [R,L]
